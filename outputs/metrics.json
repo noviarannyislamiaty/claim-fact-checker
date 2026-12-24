@@ -1,0 +1,312 @@
+{
+  "dataset": {
+    "documents": 50,
+    "sentences": 500,
+    "claims": 150,
+    "label_counts": {
+      "SUPPORTED": 50,
+      "REFUTED": 50,
+      "NOT ENOUGH INFO": 50
+    }
+  },
+  "cv": {
+    "logistic_regression": {
+      "accuracy": 0.9333,
+      "macro_f1": 0.9335,
+      "per_class": {
+        "SUPPORTED": {
+          "precision": 0.9796,
+          "recall": 0.96,
+          "f1": 0.9697,
+          "support": 50
+        },
+        "REFUTED": {
+          "precision": 0.9184,
+          "recall": 0.9,
+          "f1": 0.9091,
+          "support": 50
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.9038,
+          "recall": 0.94,
+          "f1": 0.9216,
+          "support": 50
+        }
+      },
+      "confusion_matrix": [
+        [
+          48,
+          2,
+          0
+        ],
+        [
+          0,
+          45,
+          5
+        ],
+        [
+          1,
+          2,
+          47
+        ]
+      ],
+      "labels": [
+        "SUPPORTED",
+        "REFUTED",
+        "NOT ENOUGH INFO"
+      ],
+      "fold_macro_f1": [
+        0.9327,
+        0.8682,
+        0.9333,
+        0.9666,
+        0.9666
+      ],
+      "fold_macro_f1_std": 0.0359
+    },
+    "overlap_baseline": {
+      "accuracy": 0.5533,
+      "macro_f1": 0.4461,
+      "per_class": {
+        "SUPPORTED": {
+          "precision": 0.4762,
+          "recall": 0.8,
+          "f1": 0.597,
+          "support": 50
+        },
+        "REFUTED": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 50
+        },
+        "NOT ENOUGH INFO": {
+          "precision": 0.6515,
+          "recall": 0.86,
+          "f1": 0.7414,
+          "support": 50
+        }
+      },
+      "confusion_matrix": [
+        [
+          40,
+          0,
+          10
+        ],
+        [
+          37,
+          0,
+          13
+        ],
+        [
+          7,
+          0,
+          43
+        ]
+      ],
+      "labels": [
+        "SUPPORTED",
+        "REFUTED",
+        "NOT ENOUGH INFO"
+      ]
+    },
+    "folds": 5
+  },
+  "accuracy_by_kind": {
+    "numeric": {
+      "n": 44,
+      "correct_lr": 41,
+      "correct_baseline": 17
+    },
+    "unit_conversion": {
+      "n": 8,
+      "correct_lr": 8,
+      "correct_baseline": 3
+    },
+    "feature": {
+      "n": 10,
+      "correct_lr": 10,
+      "correct_baseline": 10
+    },
+    "adjective": {
+      "n": 6,
+      "correct_lr": 6,
+      "correct_baseline": 6
+    },
+    "place": {
+      "n": 8,
+      "correct_lr": 4,
+      "correct_baseline": 4
+    },
+    "negation": {
+      "n": 16,
+      "correct_lr": 16,
+      "correct_baseline": 0
+    },
+    "antonym": {
+      "n": 8,
+      "correct_lr": 8,
+      "correct_baseline": 0
+    },
+    "unknown_entity": {
+      "n": 15,
+      "correct_lr": 15,
+      "correct_baseline": 15
+    },
+    "unstated_fact": {
+      "n": 20,
+      "correct_lr": 18,
+      "correct_baseline": 18
+    },
+    "unmentioned_feature": {
+      "n": 15,
+      "correct_lr": 14,
+      "correct_baseline": 10
+    }
+  },
+  "cv_errors": [
+    {
+      "claim_id": "C002",
+      "claim": "The Postura One holds up to 120 kg.",
+      "gold": "SUPPORTED",
+      "pred": "REFUTED",
+      "kind": "numeric"
+    },
+    {
+      "claim_id": "C010",
+      "claim": "The Tempo Arc case alone weighs 32 grams.",
+      "gold": "SUPPORTED",
+      "pred": "REFUTED",
+      "kind": "numeric"
+    },
+    {
+      "claim_id": "C059",
+      "claim": "The Postura One is covered for 12 years.",
+      "gold": "REFUTED",
+      "pred": "NOT ENOUGH INFO",
+      "kind": "numeric"
+    },
+    {
+      "claim_id": "C097",
+      "claim": "The Trailfox R2 is built in Vessmoor.",
+      "gold": "REFUTED",
+      "pred": "NOT ENOUGH INFO",
+      "kind": "place"
+    },
+    {
+      "claim_id": "C098",
+      "claim": "The Arbor Task is built in Vessmoor.",
+      "gold": "REFUTED",
+      "pred": "NOT ENOUGH INFO",
+      "kind": "place"
+    },
+    {
+      "claim_id": "C099",
+      "claim": "The Dustra V8 is built in Quillbridge.",
+      "gold": "REFUTED",
+      "pred": "NOT ENOUGH INFO",
+      "kind": "place"
+    },
+    {
+      "claim_id": "C100",
+      "claim": "The Sprocket Nova is built in Quillbridge.",
+      "gold": "REFUTED",
+      "pred": "NOT ENOUGH INFO",
+      "kind": "place"
+    },
+    {
+      "claim_id": "C121",
+      "claim": "The Alpen Cove was developed over 6 years by a team of engineers.",
+      "gold": "NOT ENOUGH INFO",
+      "pred": "REFUTED",
+      "kind": "unstated_fact"
+    },
+    {
+      "claim_id": "C134",
+      "claim": "The Calidra T3 was developed over 5 years by a team of engineers.",
+      "gold": "NOT ENOUGH INFO",
+      "pred": "REFUTED",
+      "kind": "unstated_fact"
+    },
+    {
+      "claim_id": "C142",
+      "claim": "The Ridgeline E5 includes a removable battery.",
+      "gold": "NOT ENOUGH INFO",
+      "pred": "SUPPORTED",
+      "kind": "unmentioned_feature"
+    }
+  ],
+  "retrieval": {
+    "n_claims_with_gold": 100,
+    "bm25_only": {
+      "recall@1": 0.96,
+      "recall@3": 0.98,
+      "recall@5": 0.99
+    },
+    "tfidf_only": {
+      "recall@1": 0.96,
+      "recall@3": 0.99,
+      "recall@5": 0.99
+    },
+    "hybrid": {
+      "recall@1": 0.96,
+      "recall@3": 0.99,
+      "recall@5": 1.0
+    },
+    "hybrid_entity_boost": {
+      "recall@1": 0.96,
+      "recall@3": 0.99,
+      "recall@5": 1.0
+    }
+  },
+  "coefficients_full_fit": {
+    "NOT ENOUGH INFO": {
+      "entity_known": -0.372,
+      "entity_unknown_only": 0.372,
+      "top_score": -0.639,
+      "top_tfidf": -0.164,
+      "coverage": -0.456,
+      "max_coverage_top3": -0.456,
+      "has_number": -0.61,
+      "number_match": -0.497,
+      "number_mismatch": -0.029,
+      "negation_mismatch": -0.245,
+      "negation_x_coverage": -0.224,
+      "antonym_conflict": -0.358,
+      "antonym_x_coverage": -0.222,
+      "proper_noun_swap": 0.606
+    },
+    "REFUTED": {
+      "entity_known": 0.122,
+      "entity_unknown_only": -0.122,
+      "top_score": 0.264,
+      "top_tfidf": -0.235,
+      "coverage": -0.119,
+      "max_coverage_top3": -0.119,
+      "has_number": 0.334,
+      "number_match": -0.914,
+      "number_mismatch": 0.858,
+      "negation_mismatch": 0.456,
+      "negation_x_coverage": 0.848,
+      "antonym_conflict": 0.55,
+      "antonym_x_coverage": 0.398,
+      "proper_noun_swap": -0.207
+    },
+    "SUPPORTED": {
+      "entity_known": 0.249,
+      "entity_unknown_only": -0.249,
+      "top_score": 0.375,
+      "top_tfidf": 0.399,
+      "coverage": 0.575,
+      "max_coverage_top3": 0.575,
+      "has_number": 0.276,
+      "number_match": 1.412,
+      "number_mismatch": -0.829,
+      "negation_mismatch": -0.212,
+      "negation_x_coverage": -0.624,
+      "antonym_conflict": -0.192,
+      "antonym_x_coverage": -0.176,
+      "proper_noun_swap": -0.398
+    }
+  }
+}

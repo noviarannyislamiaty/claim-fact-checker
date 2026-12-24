@@ -1,0 +1,151 @@
+claim_id,claim,label,kind,doc_id,gold_sentence
+C001,The Falcora Mini transmits video up to 10 km away.,SUPPORTED,numeric,DOC-029,2
+C002,The Postura One holds up to 120 kg.,SUPPORTED,numeric,DOC-036,1
+C003,The Zephyr Scout stays airborne for 25 minutes on a battery.,SUPPORTED,numeric,DOC-030,1
+C004,The Alpen Cove fly is rated to 4000 mm.,SUPPORTED,numeric,DOC-050,2
+C005,A 1.4-inch display tops the Chronex Fit.,SUPPORTED,numeric,DOC-033,4
+C006,Seat height on the Arbor Task goes up to 480 mm.,SUPPORTED,numeric,DOC-038,4
+C007,A 250 W hub motor drives the Metro Volt.,SUPPORTED,numeric,DOC-013,2
+C008,The Ridgeline E5 battery recharges in 4 hours.,SUPPORTED,numeric,DOC-012,4
+C009,The packed weight of the Ridgecamp 2 is 2.1 kg.,SUPPORTED,numeric,DOC-046,1
+C010,The Tempo Arc case alone weighs 32 grams.,SUPPORTED,numeric,DOC-031,3
+C011,Maximum load for the Lumbo Flex is 120 kg.,SUPPORTED,numeric,DOC-040,1
+C012,The Ristra 9 is ready to brew in 45 seconds.,SUPPORTED,numeric,DOC-043,3
+C013,The Nestor Loop includes a 3-year warranty.,SUPPORTED,numeric,DOC-007,3
+C014,"Packed, the Pinehollow 4 weighs 1.4 kg.",SUPPORTED,numeric,DOC-047,1
+C015,From a wall socket the Solvi Pack recharges in 4 hours.,SUPPORTED,numeric,DOC-020,4
+C016,Every Ember Grid carries a 5-year warranty.,SUPPORTED,numeric,DOC-010,3
+C017,In standby the Calidra T3 uses 2 watts.,SUPPORTED,numeric,DOC-006,1
+C018,The Pulsewave Mini lasts 12 hours on one charge.,SUPPORTED,numeric,DOC-003,1
+C019,The Skyvane S2 transmits video up to 4 km away.,SUPPORTED,numeric,DOC-026,2
+C020,Power rating of the Crema Forge is 1200 W.,SUPPORTED,numeric,DOC-041,4
+C021,It takes 6 hours to recharge the Trailfox R2 battery.,SUPPORTED,numeric,DOC-015,4
+C022,The Dustra V8 cleans for 180 minutes on one charge.,SUPPORTED,numeric,DOC-021,1
+C023,"Packed, the Driftwood Dome weighs 1400 grams.",SUPPORTED,unit_conversion,DOC-049,1
+C024,The Campcell X tips the scales at 12000 grams.,SUPPORTED,unit_conversion,DOC-018,3
+C025,The Sweeplo One cleans for 9000 seconds on one charge.,SUPPORTED,unit_conversion,DOC-022,1
+C026,Every Calidra T3 carries a 24-month warranty.,SUPPORTED,unit_conversion,DOC-006,3
+C027,The Solvi Pack tips the scales at 8000 grams.,SUPPORTED,unit_conversion,DOC-020,3
+C028,You can pitch the Summit Nest in 300 seconds.,SUPPORTED,unit_conversion,DOC-048,3
+C029,The Veltrix Aero comes with a 36-month warranty.,SUPPORTED,unit_conversion,DOC-001,4
+C030,Transmission range for the Hoverlark is 8000 meters.,SUPPORTED,unit_conversion,DOC-027,2
+C031,The Thermiq Halo has energy reports.,SUPPORTED,feature,DOC-008,5
+C032,The Skyvane S2 comes with return-to-home.,SUPPORTED,feature,DOC-026,5
+C033,The Hoverlark offers night mode.,SUPPORTED,feature,DOC-027,5
+C034,The Sprocket Nova supports integrated lights.,SUPPORTED,feature,DOC-014,6
+C035,The Veltrix Aero supports multipoint pairing.,SUPPORTED,feature,DOC-001,5
+C036,The Campcell X has pass-through charging.,SUPPORTED,feature,DOC-018,6
+C037,The Arbor Task comes with a seat depth slider.,SUPPORTED,feature,DOC-038,5
+C038,The Solvi Pack offers an emergency power mode.,SUPPORTED,feature,DOC-020,5
+C039,The Sonnet Drift comes with wireless charging.,SUPPORTED,feature,DOC-002,5
+C040,The Pinehollow 4 supports a vestibule.,SUPPORTED,feature,DOC-047,6
+C041,Tilt tension on the Lumbo Flex is automatic.,SUPPORTED,adjective,DOC-040,8
+C042,The Zephyr Scout saves footage to internal storage.,SUPPORTED,adjective,DOC-030,8
+C043,The Brisa Core is designed for outdoor installation.,SUPPORTED,adjective,DOC-009,8
+C044,Tilt tension on the Arbor Task is manual.,SUPPORTED,adjective,DOC-038,8
+C045,The Tempo Arc has a single band GPS receiver.,SUPPORTED,adjective,DOC-031,8
+C046,Tilt tension on the Seatwell Pro is automatic.,SUPPORTED,adjective,DOC-037,8
+C047,The Brisa Core is built in Oranview.,SUPPORTED,place,DOC-009,9
+C048,The Tidy Sentinel is built in Nordhaven Flats.,SUPPORTED,place,DOC-025,9
+C049,The Ridgeline E5 is built in Kestrel Point.,SUPPORTED,place,DOC-012,9
+C050,The Crema Forge is built in Oranview.,SUPPORTED,place,DOC-041,9
+C051,A 4-inch touch display sits on the front of the Ember Grid.,REFUTED,numeric,DOC-010,4
+C052,From a wall socket the Solvi Pack recharges in 3 hours.,REFUTED,numeric,DOC-020,4
+C053,The Trailfox R2 can travel 60 km on a single charge.,REFUTED,numeric,DOC-015,1
+C054,The Lumbo Flex seat rises to 480 mm.,REFUTED,numeric,DOC-040,4
+C055,The Voltbarn 500 delivers 300 W of continuous power.,REFUTED,numeric,DOC-016,2
+C056,On one charge the Metro Volt covers up to 80 km.,REFUTED,numeric,DOC-013,1
+C057,The Corvane Glide battery recharges in 3 hours.,REFUTED,numeric,DOC-011,4
+C058,Pump pressure on the Crema Forge is 9 bar.,REFUTED,numeric,DOC-041,1
+C059,The Postura One is covered for 12 years.,REFUTED,numeric,DOC-036,3
+C060,The Moka Prime pump reaches 19 bar.,REFUTED,numeric,DOC-045,1
+C061,In quiet mode the Tidy Sentinel runs at 58 dB.,REFUTED,numeric,DOC-025,4
+C062,Battery life on the Tempo Arc reaches 3 days.,REFUTED,numeric,DOC-031,1
+C063,The Calidra T3 includes a 5-year warranty.,REFUTED,numeric,DOC-006,3
+C064,The Hoverlark stays airborne for 40 minutes on a battery.,REFUTED,numeric,DOC-027,1
+C065,Buyers of the Harbor Buds get a 1-year limited warranty.,REFUTED,numeric,DOC-004,4
+C066,The Nestor Loop includes a 2-year warranty.,REFUTED,numeric,DOC-007,3
+C067,Battery life on the Pace Orbit reaches 14 days.,REFUTED,numeric,DOC-035,1
+C068,With the Pulsewave Mini you get 7 hours of playback per charge.,REFUTED,numeric,DOC-003,1
+C069,"At 8 kg, the Gridless Pro is easy to carry.",REFUTED,numeric,DOC-017,3
+C070,In standby the Thermiq Halo uses 3 watts.,REFUTED,numeric,DOC-008,1
+C071,In quiet mode the Nimbus Mop runs at 62 dB.,REFUTED,numeric,DOC-024,4
+C072,In quiet mode the Orbi Clean runs at 55 dB.,REFUTED,numeric,DOC-023,4
+C073,The Kinetiq Seat comes without a headrest.,REFUTED,negation,DOC-039,6
+C074,The Kiwa Echo comes without wireless charging.,REFUTED,negation,DOC-005,6
+C075,The Calidra T3 does not offer energy reports.,REFUTED,negation,DOC-006,6
+C076,The Summit Nest lacks a vestibule.,REFUTED,negation,DOC-048,5
+C077,The Crema Forge comes without a built-in grinder.,REFUTED,negation,DOC-041,5
+C078,The Thermiq Halo does not support energy reports.,REFUTED,negation,DOC-008,5
+C079,The Gridless Pro comes without a wireless charging pad.,REFUTED,negation,DOC-017,5
+C080,The Hoverlark lacks a 3-axis gimbal.,REFUTED,negation,DOC-027,6
+C081,The Veltrix Aero supports wireless charging.,REFUTED,negation,DOC-001,7
+C082,The Nimbus Mop offers carpet detection.,REFUTED,negation,DOC-024,7
+C083,The Solvi Pack includes app monitoring.,REFUTED,negation,DOC-020,7
+C084,The Ember Grid offers voice control.,REFUTED,negation,DOC-010,7
+C085,The Doppio Arc offers a PID temperature controller.,REFUTED,negation,DOC-044,7
+C086,The Lumbo Flex supports a headrest.,REFUTED,negation,DOC-040,7
+C087,The Metro Volt offers regenerative braking.,REFUTED,negation,DOC-013,7
+C088,The Wristly Neo offers offline maps.,REFUTED,negation,DOC-034,7
+C089,The Ristra 9 is a dual boiler machine.,REFUTED,antonym,DOC-043,8
+C090,The Gridless Pro uses a single cooling fan.,REFUTED,antonym,DOC-017,8
+C091,The Metro Volt is built on a foldable frame.,REFUTED,antonym,DOC-013,8
+C092,The Crema Forge is a dual boiler machine.,REFUTED,antonym,DOC-041,8
+C093,The Aerocrest Lite saves footage to external storage.,REFUTED,antonym,DOC-028,8
+C094,The Summit Nest uses a dual wall construction.,REFUTED,antonym,DOC-048,8
+C095,The Sprocket Nova is built on a foldable frame.,REFUTED,antonym,DOC-014,8
+C096,Dustbin emptying on the Tidy Sentinel is automatic.,REFUTED,antonym,DOC-025,8
+C097,The Trailfox R2 is built in Vessmoor.,REFUTED,place,DOC-015,9
+C098,The Arbor Task is built in Vessmoor.,REFUTED,place,DOC-038,9
+C099,The Dustra V8 is built in Quillbridge.,REFUTED,place,DOC-021,9
+C100,The Sprocket Nova is built in Quillbridge.,REFUTED,place,DOC-014,9
+C101,With the Zentor Q9 you get 12 hours of playback per charge.,NOT ENOUGH INFO,unknown_entity,,-1
+C102,On one charge the Halvex Prime covers up to 50 km.,NOT ENOUGH INFO,unknown_entity,,-1
+C103,Without its strap the Morrow K7 weighs 32 grams.,NOT ENOUGH INFO,unknown_entity,,-1
+C104,Stills from the Ostrel Duo camera are 12 MP.,NOT ENOUGH INFO,unknown_entity,,-1
+C105,Heat-up time on the Pyxa Rail is 45 seconds.,NOT ENOUGH INFO,unknown_entity,,-1
+C106,The Glimmer S4 cleans for 180 minutes on one charge.,NOT ENOUGH INFO,unknown_entity,,-1
+C107,"With 300 Wh of storage, the Tovik Air powers small appliances.",NOT ENOUGH INFO,unknown_entity,,-1
+C108,Every Rennu Max ships with a 10-year warranty.,NOT ENOUGH INFO,unknown_entity,,-1
+C109,The Vortell 3 pump reaches 20 bar.,NOT ENOUGH INFO,unknown_entity,,-1
+C110,The Quorra Lite shoots 20 MP photos.,NOT ENOUGH INFO,unknown_entity,,-1
+C111,A single Brix Halo earbud weighs only 7 grams.,NOT ENOUGH INFO,unknown_entity,,-1
+C112,The Nuvant X2 fly is rated to 4000 mm.,NOT ENOUGH INFO,unknown_entity,,-1
+C113,Pump pressure on the Cindel Go is 19 bar.,NOT ENOUGH INFO,unknown_entity,,-1
+C114,The Arvo Plus includes a 3-year warranty.,NOT ENOUGH INFO,unknown_entity,,-1
+C115,The Selka R1 has a 1.2 liter water tank.,NOT ENOUGH INFO,unknown_entity,,-1
+C116,The Tempo Arc ships in fully recyclable packaging.,NOT ENOUGH INFO,unstated_fact,DOC-031,-1
+C117,The Gridless Pro is the best-selling portable power station in Elmsreach.,NOT ENOUGH INFO,unstated_fact,DOC-017,-1
+C118,The Ridgeline E5 is sold in 30 countries.,NOT ENOUGH INFO,unstated_fact,DOC-012,-1
+C119,The Ridgecamp 2 ships in fully recyclable packaging.,NOT ENOUGH INFO,unstated_fact,DOC-046,-1
+C120,The Veltrix Aero is sold in 30 countries.,NOT ENOUGH INFO,unstated_fact,DOC-001,-1
+C121,The Alpen Cove was developed over 6 years by a team of engineers.,NOT ENOUGH INFO,unstated_fact,DOC-050,-1
+C122,"Over 40,000 units of the Pace Orbit have been sold.",NOT ENOUGH INFO,unstated_fact,DOC-035,-1
+C123,The Pulsewave Mini is sold in 30 countries.,NOT ENOUGH INFO,unstated_fact,DOC-003,-1
+C124,The Summit Nest ships in fully recyclable packaging.,NOT ENOUGH INFO,unstated_fact,DOC-048,-1
+C125,The Trailfox R2 won the 2025 Lumen Design Prize.,NOT ENOUGH INFO,unstated_fact,DOC-015,-1
+C126,The Campcell X is the best-selling portable power station in Elmsreach.,NOT ENOUGH INFO,unstated_fact,DOC-018,-1
+C127,The Orbi Clean is sold in 30 countries.,NOT ENOUGH INFO,unstated_fact,DOC-023,-1
+C128,The Doppio Arc has an average customer rating of 4.8 stars.,NOT ENOUGH INFO,unstated_fact,DOC-044,-1
+C129,"Over 40,000 units of the Wristly Neo have been sold.",NOT ENOUGH INFO,unstated_fact,DOC-034,-1
+C130,The Chronex Fit has an average customer rating of 4.8 stars.,NOT ENOUGH INFO,unstated_fact,DOC-033,-1
+C131,The Corvane Glide has an average customer rating of 4.8 stars.,NOT ENOUGH INFO,unstated_fact,DOC-011,-1
+C132,The Skyvane S2 won the 2025 Lumen Design Prize.,NOT ENOUGH INFO,unstated_fact,DOC-026,-1
+C133,The Crema Forge is sold in 30 countries.,NOT ENOUGH INFO,unstated_fact,DOC-041,-1
+C134,The Calidra T3 was developed over 5 years by a team of engineers.,NOT ENOUGH INFO,unstated_fact,DOC-006,-1
+C135,"Over 40,000 units of the Sprocket Nova have been sold.",NOT ENOUGH INFO,unstated_fact,DOC-014,-1
+C136,The Lyra Band offers built-in GPS.,NOT ENOUGH INFO,unmentioned_feature,DOC-032,-1
+C137,The Sonnet Drift supports multipoint pairing.,NOT ENOUGH INFO,unmentioned_feature,DOC-002,-1
+C138,The Sprocket Nova includes a torque sensor.,NOT ENOUGH INFO,unmentioned_feature,DOC-014,-1
+C139,The Kiwa Echo includes spatial audio.,NOT ENOUGH INFO,unmentioned_feature,DOC-005,-1
+C140,The Aerocrest Lite includes a follow-me mode.,NOT ENOUGH INFO,unmentioned_feature,DOC-028,-1
+C141,The Pulsewave Mini offers multipoint pairing.,NOT ENOUGH INFO,unmentioned_feature,DOC-003,-1
+C142,The Ridgeline E5 includes a removable battery.,NOT ENOUGH INFO,unmentioned_feature,DOC-012,-1
+C143,The Pace Orbit offers sleep tracking.,NOT ENOUGH INFO,unmentioned_feature,DOC-035,-1
+C144,The Sweeplo One includes carpet detection.,NOT ENOUGH INFO,unmentioned_feature,DOC-022,-1
+C145,The Brisa Core includes energy reports.,NOT ENOUGH INFO,unmentioned_feature,DOC-009,-1
+C146,The Tempo Arc supports an altimeter.,NOT ENOUGH INFO,unmentioned_feature,DOC-031,-1
+C147,The Ember Grid includes geofencing.,NOT ENOUGH INFO,unmentioned_feature,DOC-010,-1
+C148,The Wristly Neo includes built-in GPS.,NOT ENOUGH INFO,unmentioned_feature,DOC-034,-1
+C149,The Arbor Task includes a tilt lock.,NOT ENOUGH INFO,unmentioned_feature,DOC-038,-1
+C150,The Falcora Mini supports obstacle avoidance.,NOT ENOUGH INFO,unmentioned_feature,DOC-029,-1

@@ -1,0 +1,905 @@
+{
+  "client": "Brightline Copy Studio (fictional B2B marketing agency)",
+  "documents": [
+    {
+      "doc_id": "DOC-001",
+      "title": "Veltrix Aero spec sheet (fictional)",
+      "product": "Veltrix Aero",
+      "category": "earbuds",
+      "sentences": [
+        "The Veltrix Aero is a earbuds made by Oakshade Outfitters.",
+        "The Veltrix Aero delivers up to 8 hours of battery life on a single charge.",
+        "A full charge of the Veltrix Aero takes 60 minutes.",
+        "Each Veltrix Aero earbud weighs 7 grams.",
+        "The Veltrix Aero is covered by a 3-year limited warranty.",
+        "The Veltrix Aero supports multipoint pairing.",
+        "The Veltrix Aero also includes spatial audio.",
+        "The Veltrix Aero does not support wireless charging.",
+        "The Veltrix Aero charging case has a matte finish.",
+        "The Veltrix Aero is assembled in Port Calder."
+      ]
+    },
+    {
+      "doc_id": "DOC-002",
+      "title": "Sonnet Drift spec sheet (fictional)",
+      "product": "Sonnet Drift",
+      "category": "earbuds",
+      "sentences": [
+        "The Sonnet Drift is a earbuds made by Quillmark Labs.",
+        "The Sonnet Drift delivers up to 6 hours of battery life on a single charge.",
+        "A full charge of the Sonnet Drift takes 45 minutes.",
+        "Each Sonnet Drift earbud weighs 7 grams.",
+        "The Sonnet Drift is covered by a 2-year limited warranty.",
+        "The Sonnet Drift supports wireless charging.",
+        "The Sonnet Drift also includes spatial audio.",
+        "The Sonnet Drift does not support a transparency mode.",
+        "The Sonnet Drift charging case has a matte finish.",
+        "The Sonnet Drift is assembled in Vessmoor."
+      ]
+    },
+    {
+      "doc_id": "DOC-003",
+      "title": "Pulsewave Mini spec sheet (fictional)",
+      "product": "Pulsewave Mini",
+      "category": "earbuds",
+      "sentences": [
+        "The Pulsewave Mini is a earbuds made by Brenwick Instruments.",
+        "The Pulsewave Mini delivers up to 12 hours of battery life on a single charge.",
+        "A full charge of the Pulsewave Mini takes 45 minutes.",
+        "Each Pulsewave Mini earbud weighs 7 grams.",
+        "The Pulsewave Mini is covered by a 1-year limited warranty.",
+        "The Pulsewave Mini supports a transparency mode.",
+        "The Pulsewave Mini also includes spatial audio.",
+        "The Pulsewave Mini does not support wireless charging.",
+        "The Pulsewave Mini charging case has a matte finish.",
+        "The Pulsewave Mini is assembled in Kestrel Point."
+      ]
+    },
+    {
+      "doc_id": "DOC-004",
+      "title": "Harbor Buds spec sheet (fictional)",
+      "product": "Harbor Buds",
+      "category": "earbuds",
+      "sentences": [
+        "The Harbor Buds is a earbuds made by Oakshade Outfitters.",
+        "The Harbor Buds delivers up to 10 hours of battery life on a single charge.",
+        "A full charge of the Harbor Buds takes 45 minutes.",
+        "Each Harbor Buds earbud weighs 6 grams.",
+        "The Harbor Buds is covered by a 3-year limited warranty.",
+        "The Harbor Buds supports a transparency mode.",
+        "The Harbor Buds also includes spatial audio.",
+        "The Harbor Buds does not support wireless charging.",
+        "The Harbor Buds charging case has a matte finish.",
+        "The Harbor Buds is assembled in Vessmoor."
+      ]
+    },
+    {
+      "doc_id": "DOC-005",
+      "title": "Kiwa Echo spec sheet (fictional)",
+      "product": "Kiwa Echo",
+      "category": "earbuds",
+      "sentences": [
+        "The Kiwa Echo is a earbuds made by Driftcore Systems.",
+        "The Kiwa Echo delivers up to 10 hours of battery life on a single charge.",
+        "A full charge of the Kiwa Echo takes 45 minutes.",
+        "Each Kiwa Echo earbud weighs 5 grams.",
+        "The Kiwa Echo is covered by a 2-year limited warranty.",
+        "The Kiwa Echo supports active noise cancellation.",
+        "The Kiwa Echo also includes wireless charging.",
+        "The Kiwa Echo does not support multipoint pairing.",
+        "The Kiwa Echo charging case has a glossy finish.",
+        "The Kiwa Echo is assembled in Oranview."
+      ]
+    },
+    {
+      "doc_id": "DOC-006",
+      "title": "Calidra T3 spec sheet (fictional)",
+      "product": "Calidra T3",
+      "category": "thermostat",
+      "sentences": [
+        "The Calidra T3 is a smart thermostat made by Sablewind Tech.",
+        "The Calidra T3 draws 2 watts in standby mode.",
+        "The Calidra T3 room sensor works at distances of up to 15 meters.",
+        "The Calidra T3 is backed by a 2-year warranty.",
+        "The Calidra T3 has a 4-inch touch display.",
+        "The Calidra T3 supports offline schedules.",
+        "The Calidra T3 also includes energy reports.",
+        "The Calidra T3 does not support humidity sensing.",
+        "The Calidra T3 is rated for outdoor installation only.",
+        "The Calidra T3 is assembled in Oranview."
+      ]
+    },
+    {
+      "doc_id": "DOC-007",
+      "title": "Nestor Loop spec sheet (fictional)",
+      "product": "Nestor Loop",
+      "category": "thermostat",
+      "sentences": [
+        "The Nestor Loop is a smart thermostat made by Lumora Devices.",
+        "The Nestor Loop draws 3 watts in standby mode.",
+        "The Nestor Loop room sensor works at distances of up to 30 meters.",
+        "The Nestor Loop is backed by a 3-year warranty.",
+        "The Nestor Loop has a 4-inch touch display.",
+        "The Nestor Loop supports offline schedules.",
+        "The Nestor Loop also includes voice control.",
+        "The Nestor Loop does not support humidity sensing.",
+        "The Nestor Loop is rated for indoor installation only.",
+        "The Nestor Loop is assembled in Elmsreach."
+      ]
+    },
+    {
+      "doc_id": "DOC-008",
+      "title": "Thermiq Halo spec sheet (fictional)",
+      "product": "Thermiq Halo",
+      "category": "thermostat",
+      "sentences": [
+        "The Thermiq Halo is a smart thermostat made by Driftcore Systems.",
+        "The Thermiq Halo draws 2 watts in standby mode.",
+        "The Thermiq Halo room sensor works at distances of up to 30 meters.",
+        "The Thermiq Halo is backed by a 2-year warranty.",
+        "The Thermiq Halo has a 4-inch touch display.",
+        "The Thermiq Halo supports energy reports.",
+        "The Thermiq Halo also includes offline schedules.",
+        "The Thermiq Halo does not support voice control.",
+        "The Thermiq Halo is rated for outdoor installation only.",
+        "The Thermiq Halo is assembled in Oranview."
+      ]
+    },
+    {
+      "doc_id": "DOC-009",
+      "title": "Brisa Core spec sheet (fictional)",
+      "product": "Brisa Core",
+      "category": "thermostat",
+      "sentences": [
+        "The Brisa Core is a smart thermostat made by Driftcore Systems.",
+        "The Brisa Core draws 1 watts in standby mode.",
+        "The Brisa Core room sensor works at distances of up to 10 meters.",
+        "The Brisa Core is backed by a 3-year warranty.",
+        "The Brisa Core has a 3-inch touch display.",
+        "The Brisa Core supports offline schedules.",
+        "The Brisa Core also includes voice control.",
+        "The Brisa Core does not support humidity sensing.",
+        "The Brisa Core is rated for outdoor installation only.",
+        "The Brisa Core is assembled in Oranview."
+      ]
+    },
+    {
+      "doc_id": "DOC-010",
+      "title": "Ember Grid spec sheet (fictional)",
+      "product": "Ember Grid",
+      "category": "thermostat",
+      "sentences": [
+        "The Ember Grid is a smart thermostat made by Driftcore Systems.",
+        "The Ember Grid draws 3 watts in standby mode.",
+        "The Ember Grid room sensor works at distances of up to 30 meters.",
+        "The Ember Grid is backed by a 5-year warranty.",
+        "The Ember Grid has a 3-inch touch display.",
+        "The Ember Grid supports humidity sensing.",
+        "The Ember Grid also includes energy reports.",
+        "The Ember Grid does not support voice control.",
+        "The Ember Grid is rated for outdoor installation only.",
+        "The Ember Grid is assembled in Vessmoor."
+      ]
+    },
+    {
+      "doc_id": "DOC-011",
+      "title": "Corvane Glide spec sheet (fictional)",
+      "product": "Corvane Glide",
+      "category": "ebike",
+      "sentences": [
+        "The Corvane Glide is a e-bike made by Ferrovane Works.",
+        "The Corvane Glide reaches a range of up to 50 km per charge.",
+        "The Corvane Glide uses a 250 W hub motor.",
+        "The Corvane Glide weighs 22 kg including the battery.",
+        "Recharging the Corvane Glide battery takes 4 hours.",
+        "The Corvane Glide supports regenerative braking.",
+        "The Corvane Glide also includes a removable battery.",
+        "The Corvane Glide does not support a torque sensor.",
+        "The Corvane Glide has a rigid aluminium frame.",
+        "The Corvane Glide is assembled in Nordhaven Flats."
+      ]
+    },
+    {
+      "doc_id": "DOC-012",
+      "title": "Ridgeline E5 spec sheet (fictional)",
+      "product": "Ridgeline E5",
+      "category": "ebike",
+      "sentences": [
+        "The Ridgeline E5 is a e-bike made by Oakshade Outfitters.",
+        "The Ridgeline E5 reaches a range of up to 80 km per charge.",
+        "The Ridgeline E5 uses a 500 W hub motor.",
+        "The Ridgeline E5 weighs 22 kg including the battery.",
+        "Recharging the Ridgeline E5 battery takes 4 hours.",
+        "The Ridgeline E5 supports regenerative braking.",
+        "The Ridgeline E5 also includes integrated lights.",
+        "The Ridgeline E5 does not support a torque sensor.",
+        "The Ridgeline E5 has a foldable aluminium frame.",
+        "The Ridgeline E5 is assembled in Kestrel Point."
+      ]
+    },
+    {
+      "doc_id": "DOC-013",
+      "title": "Metro Volt spec sheet (fictional)",
+      "product": "Metro Volt",
+      "category": "ebike",
+      "sentences": [
+        "The Metro Volt is a e-bike made by Driftcore Systems.",
+        "The Metro Volt reaches a range of up to 60 km per charge.",
+        "The Metro Volt uses a 250 W hub motor.",
+        "The Metro Volt weighs 20 kg including the battery.",
+        "Recharging the Metro Volt battery takes 4 hours.",
+        "The Metro Volt supports a removable battery.",
+        "The Metro Volt also includes app-based locking.",
+        "The Metro Volt does not support regenerative braking.",
+        "The Metro Volt has a rigid aluminium frame.",
+        "The Metro Volt is assembled in Nordhaven Flats."
+      ]
+    },
+    {
+      "doc_id": "DOC-014",
+      "title": "Sprocket Nova spec sheet (fictional)",
+      "product": "Sprocket Nova",
+      "category": "ebike",
+      "sentences": [
+        "The Sprocket Nova is a e-bike made by Lumora Devices.",
+        "The Sprocket Nova reaches a range of up to 70 km per charge.",
+        "The Sprocket Nova uses a 250 W hub motor.",
+        "The Sprocket Nova weighs 20 kg including the battery.",
+        "Recharging the Sprocket Nova battery takes 6 hours.",
+        "The Sprocket Nova supports regenerative braking.",
+        "The Sprocket Nova also includes integrated lights.",
+        "The Sprocket Nova does not support app-based locking.",
+        "The Sprocket Nova has a rigid aluminium frame.",
+        "The Sprocket Nova is assembled in Port Calder."
+      ]
+    },
+    {
+      "doc_id": "DOC-015",
+      "title": "Trailfox R2 spec sheet (fictional)",
+      "product": "Trailfox R2",
+      "category": "ebike",
+      "sentences": [
+        "The Trailfox R2 is a e-bike made by Quillmark Labs.",
+        "The Trailfox R2 reaches a range of up to 100 km per charge.",
+        "The Trailfox R2 uses a 350 W hub motor.",
+        "The Trailfox R2 weighs 24 kg including the battery.",
+        "Recharging the Trailfox R2 battery takes 6 hours.",
+        "The Trailfox R2 supports a torque sensor.",
+        "The Trailfox R2 also includes a removable battery.",
+        "The Trailfox R2 does not support integrated lights.",
+        "The Trailfox R2 has a foldable aluminium frame.",
+        "The Trailfox R2 is assembled in Quillbridge."
+      ]
+    },
+    {
+      "doc_id": "DOC-016",
+      "title": "Voltbarn 500 spec sheet (fictional)",
+      "product": "Voltbarn 500",
+      "category": "powerstation",
+      "sentences": [
+        "The Voltbarn 500 is a portable power station made by Driftcore Systems.",
+        "The Voltbarn 500 stores 500 Wh of energy.",
+        "The Voltbarn 500 provides a continuous output of 1200 W.",
+        "The Voltbarn 500 weighs 8 kg.",
+        "The Voltbarn 500 recharges from a wall outlet in 2 hours.",
+        "The Voltbarn 500 supports solar input.",
+        "The Voltbarn 500 also includes an emergency power mode.",
+        "The Voltbarn 500 does not support app monitoring.",
+        "The Voltbarn 500 has a single cooling fan.",
+        "The Voltbarn 500 is assembled in Nordhaven Flats."
+      ]
+    },
+    {
+      "doc_id": "DOC-017",
+      "title": "Gridless Pro spec sheet (fictional)",
+      "product": "Gridless Pro",
+      "category": "powerstation",
+      "sentences": [
+        "The Gridless Pro is a portable power station made by Oakshade Outfitters.",
+        "The Gridless Pro stores 700 Wh of energy.",
+        "The Gridless Pro provides a continuous output of 300 W.",
+        "The Gridless Pro weighs 6 kg.",
+        "The Gridless Pro recharges from a wall outlet in 3 hours.",
+        "The Gridless Pro supports a wireless charging pad.",
+        "The Gridless Pro also includes solar input.",
+        "The Gridless Pro does not support pass-through charging.",
+        "The Gridless Pro has a dual cooling fan.",
+        "The Gridless Pro is assembled in Elmsreach."
+      ]
+    },
+    {
+      "doc_id": "DOC-018",
+      "title": "Campcell X spec sheet (fictional)",
+      "product": "Campcell X",
+      "category": "powerstation",
+      "sentences": [
+        "The Campcell X is a portable power station made by Lumora Devices.",
+        "The Campcell X stores 300 Wh of energy.",
+        "The Campcell X provides a continuous output of 300 W.",
+        "The Campcell X weighs 12 kg.",
+        "The Campcell X recharges from a wall outlet in 5 hours.",
+        "The Campcell X supports a wireless charging pad.",
+        "The Campcell X also includes pass-through charging.",
+        "The Campcell X does not support solar input.",
+        "The Campcell X has a dual cooling fan.",
+        "The Campcell X is assembled in Vessmoor."
+      ]
+    },
+    {
+      "doc_id": "DOC-019",
+      "title": "Ampere Den spec sheet (fictional)",
+      "product": "Ampere Den",
+      "category": "powerstation",
+      "sentences": [
+        "The Ampere Den is a portable power station made by Sablewind Tech.",
+        "The Ampere Den stores 700 Wh of energy.",
+        "The Ampere Den provides a continuous output of 1200 W.",
+        "The Ampere Den weighs 8 kg.",
+        "The Ampere Den recharges from a wall outlet in 2 hours.",
+        "The Ampere Den supports an emergency power mode.",
+        "The Ampere Den also includes app monitoring.",
+        "The Ampere Den does not support pass-through charging.",
+        "The Ampere Den has a single cooling fan.",
+        "The Ampere Den is assembled in Tarrow Bay."
+      ]
+    },
+    {
+      "doc_id": "DOC-020",
+      "title": "Solvi Pack spec sheet (fictional)",
+      "product": "Solvi Pack",
+      "category": "powerstation",
+      "sentences": [
+        "The Solvi Pack is a portable power station made by Driftcore Systems.",
+        "The Solvi Pack stores 700 Wh of energy.",
+        "The Solvi Pack provides a continuous output of 800 W.",
+        "The Solvi Pack weighs 8 kg.",
+        "The Solvi Pack recharges from a wall outlet in 4 hours.",
+        "The Solvi Pack supports an emergency power mode.",
+        "The Solvi Pack also includes pass-through charging.",
+        "The Solvi Pack does not support app monitoring.",
+        "The Solvi Pack has a single cooling fan.",
+        "The Solvi Pack is assembled in Quillbridge."
+      ]
+    },
+    {
+      "doc_id": "DOC-021",
+      "title": "Dustra V8 spec sheet (fictional)",
+      "product": "Dustra V8",
+      "category": "vacuum",
+      "sentences": [
+        "The Dustra V8 is a robot vacuum made by Corvane Mobility.",
+        "The Dustra V8 runs for up to 180 minutes per charge.",
+        "The Dustra V8 generates 2500 Pa of suction.",
+        "The Dustra V8 dustbin holds 400 ml.",
+        "The Dustra V8 operates at 62 dB in quiet mode.",
+        "The Dustra V8 supports no-go zones.",
+        "The Dustra V8 also includes carpet detection.",
+        "The Dustra V8 does not support mopping.",
+        "The Dustra V8 uses manual dustbin emptying.",
+        "The Dustra V8 is assembled in Tarrow Bay."
+      ]
+    },
+    {
+      "doc_id": "DOC-022",
+      "title": "Sweeplo One spec sheet (fictional)",
+      "product": "Sweeplo One",
+      "category": "vacuum",
+      "sentences": [
+        "The Sweeplo One is a robot vacuum made by Corvane Mobility.",
+        "The Sweeplo One runs for up to 150 minutes per charge.",
+        "The Sweeplo One generates 4000 Pa of suction.",
+        "The Sweeplo One dustbin holds 450 ml.",
+        "The Sweeplo One operates at 58 dB in quiet mode.",
+        "The Sweeplo One supports mopping.",
+        "The Sweeplo One also includes a self-emptying dock.",
+        "The Sweeplo One does not support no-go zones.",
+        "The Sweeplo One uses automatic dustbin emptying.",
+        "The Sweeplo One is assembled in Quillbridge."
+      ]
+    },
+    {
+      "doc_id": "DOC-023",
+      "title": "Orbi Clean spec sheet (fictional)",
+      "product": "Orbi Clean",
+      "category": "vacuum",
+      "sentences": [
+        "The Orbi Clean is a robot vacuum made by Teslow Appliances.",
+        "The Orbi Clean runs for up to 120 minutes per charge.",
+        "The Orbi Clean generates 4000 Pa of suction.",
+        "The Orbi Clean dustbin holds 300 ml.",
+        "The Orbi Clean operates at 62 dB in quiet mode.",
+        "The Orbi Clean supports carpet detection.",
+        "The Orbi Clean also includes mopping.",
+        "The Orbi Clean does not support no-go zones.",
+        "The Orbi Clean uses automatic dustbin emptying.",
+        "The Orbi Clean is assembled in Quillbridge."
+      ]
+    },
+    {
+      "doc_id": "DOC-024",
+      "title": "Nimbus Mop spec sheet (fictional)",
+      "product": "Nimbus Mop",
+      "category": "vacuum",
+      "sentences": [
+        "The Nimbus Mop is a robot vacuum made by Lumora Devices.",
+        "The Nimbus Mop runs for up to 120 minutes per charge.",
+        "The Nimbus Mop generates 4000 Pa of suction.",
+        "The Nimbus Mop dustbin holds 450 ml.",
+        "The Nimbus Mop operates at 52 dB in quiet mode.",
+        "The Nimbus Mop supports a self-emptying dock.",
+        "The Nimbus Mop also includes lidar mapping.",
+        "The Nimbus Mop does not support carpet detection.",
+        "The Nimbus Mop uses manual dustbin emptying.",
+        "The Nimbus Mop is assembled in Nordhaven Flats."
+      ]
+    },
+    {
+      "doc_id": "DOC-025",
+      "title": "Tidy Sentinel spec sheet (fictional)",
+      "product": "Tidy Sentinel",
+      "category": "vacuum",
+      "sentences": [
+        "The Tidy Sentinel is a robot vacuum made by Lumora Devices.",
+        "The Tidy Sentinel runs for up to 90 minutes per charge.",
+        "The Tidy Sentinel generates 2500 Pa of suction.",
+        "The Tidy Sentinel dustbin holds 600 ml.",
+        "The Tidy Sentinel operates at 55 dB in quiet mode.",
+        "The Tidy Sentinel supports lidar mapping.",
+        "The Tidy Sentinel also includes carpet detection.",
+        "The Tidy Sentinel does not support a self-emptying dock.",
+        "The Tidy Sentinel uses manual dustbin emptying.",
+        "The Tidy Sentinel is assembled in Nordhaven Flats."
+      ]
+    },
+    {
+      "doc_id": "DOC-026",
+      "title": "Skyvane S2 spec sheet (fictional)",
+      "product": "Skyvane S2",
+      "category": "drone",
+      "sentences": [
+        "The Skyvane S2 is a camera drone made by Hexaline Gear.",
+        "The Skyvane S2 flies for up to 25 minutes per battery.",
+        "The Skyvane S2 has a transmission range of 4 km.",
+        "The Skyvane S2 weighs 320 grams at takeoff.",
+        "The Skyvane S2 camera captures 20 MP stills.",
+        "The Skyvane S2 supports return-to-home.",
+        "The Skyvane S2 also includes a 3-axis gimbal.",
+        "The Skyvane S2 does not support obstacle avoidance.",
+        "The Skyvane S2 records to internal storage.",
+        "The Skyvane S2 is assembled in Tarrow Bay."
+      ]
+    },
+    {
+      "doc_id": "DOC-027",
+      "title": "Hoverlark spec sheet (fictional)",
+      "product": "Hoverlark",
+      "category": "drone",
+      "sentences": [
+        "The Hoverlark is a camera drone made by Sablewind Tech.",
+        "The Hoverlark flies for up to 34 minutes per battery.",
+        "The Hoverlark has a transmission range of 8 km.",
+        "The Hoverlark weighs 720 grams at takeoff.",
+        "The Hoverlark camera captures 12 MP stills.",
+        "The Hoverlark supports night mode.",
+        "The Hoverlark also includes a 3-axis gimbal.",
+        "The Hoverlark does not support a follow-me mode.",
+        "The Hoverlark records to internal storage.",
+        "The Hoverlark is assembled in Nordhaven Flats."
+      ]
+    },
+    {
+      "doc_id": "DOC-028",
+      "title": "Aerocrest Lite spec sheet (fictional)",
+      "product": "Aerocrest Lite",
+      "category": "drone",
+      "sentences": [
+        "The Aerocrest Lite is a camera drone made by Corvane Mobility.",
+        "The Aerocrest Lite flies for up to 25 minutes per battery.",
+        "The Aerocrest Lite has a transmission range of 10 km.",
+        "The Aerocrest Lite weighs 320 grams at takeoff.",
+        "The Aerocrest Lite camera captures 48 MP stills.",
+        "The Aerocrest Lite supports a 3-axis gimbal.",
+        "The Aerocrest Lite also includes return-to-home.",
+        "The Aerocrest Lite does not support night mode.",
+        "The Aerocrest Lite records to internal storage.",
+        "The Aerocrest Lite is assembled in Vessmoor."
+      ]
+    },
+    {
+      "doc_id": "DOC-029",
+      "title": "Falcora Mini spec sheet (fictional)",
+      "product": "Falcora Mini",
+      "category": "drone",
+      "sentences": [
+        "The Falcora Mini is a camera drone made by Quillmark Labs.",
+        "The Falcora Mini flies for up to 34 minutes per battery.",
+        "The Falcora Mini has a transmission range of 10 km.",
+        "The Falcora Mini weighs 249 grams at takeoff.",
+        "The Falcora Mini camera captures 48 MP stills.",
+        "The Falcora Mini supports return-to-home.",
+        "The Falcora Mini also includes a 3-axis gimbal.",
+        "The Falcora Mini does not support night mode.",
+        "The Falcora Mini records to external storage.",
+        "The Falcora Mini is assembled in Vessmoor."
+      ]
+    },
+    {
+      "doc_id": "DOC-030",
+      "title": "Zephyr Scout spec sheet (fictional)",
+      "product": "Zephyr Scout",
+      "category": "drone",
+      "sentences": [
+        "The Zephyr Scout is a camera drone made by Corvane Mobility.",
+        "The Zephyr Scout flies for up to 25 minutes per battery.",
+        "The Zephyr Scout has a transmission range of 4 km.",
+        "The Zephyr Scout weighs 720 grams at takeoff.",
+        "The Zephyr Scout camera captures 20 MP stills.",
+        "The Zephyr Scout supports obstacle avoidance.",
+        "The Zephyr Scout also includes a 3-axis gimbal.",
+        "The Zephyr Scout does not support return-to-home.",
+        "The Zephyr Scout records to internal storage.",
+        "The Zephyr Scout is assembled in Oranview."
+      ]
+    },
+    {
+      "doc_id": "DOC-031",
+      "title": "Tempo Arc spec sheet (fictional)",
+      "product": "Tempo Arc",
+      "category": "watch",
+      "sentences": [
+        "The Tempo Arc is a smartwatch made by Corvane Mobility.",
+        "The Tempo Arc runs for up to 14 days on a single charge.",
+        "The Tempo Arc is water resistant to 50 meters.",
+        "The Tempo Arc weighs 32 grams without the strap.",
+        "The Tempo Arc has a 1.4-inch display.",
+        "The Tempo Arc supports sleep tracking.",
+        "The Tempo Arc also includes offline maps.",
+        "The Tempo Arc does not support built-in GPS.",
+        "The Tempo Arc uses a single band GPS receiver.",
+        "The Tempo Arc is assembled in Elmsreach."
+      ]
+    },
+    {
+      "doc_id": "DOC-032",
+      "title": "Lyra Band spec sheet (fictional)",
+      "product": "Lyra Band",
+      "category": "watch",
+      "sentences": [
+        "The Lyra Band is a smartwatch made by Lumora Devices.",
+        "The Lyra Band runs for up to 5 days on a single charge.",
+        "The Lyra Band is water resistant to 50 meters.",
+        "The Lyra Band weighs 28 grams without the strap.",
+        "The Lyra Band has a 1.2-inch display.",
+        "The Lyra Band supports offline maps.",
+        "The Lyra Band also includes contactless payments.",
+        "The Lyra Band does not support an altimeter.",
+        "The Lyra Band uses a single band GPS receiver.",
+        "The Lyra Band is assembled in Tarrow Bay."
+      ]
+    },
+    {
+      "doc_id": "DOC-033",
+      "title": "Chronex Fit spec sheet (fictional)",
+      "product": "Chronex Fit",
+      "category": "watch",
+      "sentences": [
+        "The Chronex Fit is a smartwatch made by Lumora Devices.",
+        "The Chronex Fit runs for up to 10 days on a single charge.",
+        "The Chronex Fit is water resistant to 30 meters.",
+        "The Chronex Fit weighs 28 grams without the strap.",
+        "The Chronex Fit has a 1.4-inch display.",
+        "The Chronex Fit supports offline maps.",
+        "The Chronex Fit also includes built-in GPS.",
+        "The Chronex Fit does not support sleep tracking.",
+        "The Chronex Fit uses a dual band GPS receiver.",
+        "The Chronex Fit is assembled in Kestrel Point."
+      ]
+    },
+    {
+      "doc_id": "DOC-034",
+      "title": "Wristly Neo spec sheet (fictional)",
+      "product": "Wristly Neo",
+      "category": "watch",
+      "sentences": [
+        "The Wristly Neo is a smartwatch made by Quillmark Labs.",
+        "The Wristly Neo runs for up to 7 days on a single charge.",
+        "The Wristly Neo is water resistant to 50 meters.",
+        "The Wristly Neo weighs 32 grams without the strap.",
+        "The Wristly Neo has a 1.4-inch display.",
+        "The Wristly Neo supports an altimeter.",
+        "The Wristly Neo also includes contactless payments.",
+        "The Wristly Neo does not support offline maps.",
+        "The Wristly Neo uses a dual band GPS receiver.",
+        "The Wristly Neo is assembled in Elmsreach."
+      ]
+    },
+    {
+      "doc_id": "DOC-035",
+      "title": "Pace Orbit spec sheet (fictional)",
+      "product": "Pace Orbit",
+      "category": "watch",
+      "sentences": [
+        "The Pace Orbit is a smartwatch made by Ferrovane Works.",
+        "The Pace Orbit runs for up to 10 days on a single charge.",
+        "The Pace Orbit is water resistant to 100 meters.",
+        "The Pace Orbit weighs 28 grams without the strap.",
+        "The Pace Orbit has a 1.4-inch display.",
+        "The Pace Orbit supports contactless payments.",
+        "The Pace Orbit also includes built-in GPS.",
+        "The Pace Orbit does not support an altimeter.",
+        "The Pace Orbit uses a single band GPS receiver.",
+        "The Pace Orbit is assembled in Quillbridge."
+      ]
+    },
+    {
+      "doc_id": "DOC-036",
+      "title": "Postura One spec sheet (fictional)",
+      "product": "Postura One",
+      "category": "chair",
+      "sentences": [
+        "The Postura One is a office chair made by Brenwick Instruments.",
+        "The Postura One supports a maximum load of 120 kg.",
+        "The Postura One weighs 18 kg fully assembled.",
+        "The Postura One carries a 10-year warranty.",
+        "The Postura One seat height adjusts up to 480 mm.",
+        "The Postura One supports a headrest.",
+        "The Postura One also includes a tilt lock.",
+        "The Postura One does not support adjustable lumbar support.",
+        "The Postura One has manual tilt tension adjustment.",
+        "The Postura One is assembled in Kestrel Point."
+      ]
+    },
+    {
+      "doc_id": "DOC-037",
+      "title": "Seatwell Pro spec sheet (fictional)",
+      "product": "Seatwell Pro",
+      "category": "chair",
+      "sentences": [
+        "The Seatwell Pro is a office chair made by Teslow Appliances.",
+        "The Seatwell Pro supports a maximum load of 150 kg.",
+        "The Seatwell Pro weighs 21 kg fully assembled.",
+        "The Seatwell Pro carries a 10-year warranty.",
+        "The Seatwell Pro seat height adjusts up to 480 mm.",
+        "The Seatwell Pro supports 4D armrests.",
+        "The Seatwell Pro also includes a headrest.",
+        "The Seatwell Pro does not support a tilt lock.",
+        "The Seatwell Pro has automatic tilt tension adjustment.",
+        "The Seatwell Pro is assembled in Vessmoor."
+      ]
+    },
+    {
+      "doc_id": "DOC-038",
+      "title": "Arbor Task spec sheet (fictional)",
+      "product": "Arbor Task",
+      "category": "chair",
+      "sentences": [
+        "The Arbor Task is a office chair made by Ferrovane Works.",
+        "The Arbor Task supports a maximum load of 120 kg.",
+        "The Arbor Task weighs 14 kg fully assembled.",
+        "The Arbor Task carries a 10-year warranty.",
+        "The Arbor Task seat height adjusts up to 480 mm.",
+        "The Arbor Task supports a seat depth slider.",
+        "The Arbor Task also includes a headrest.",
+        "The Arbor Task does not support adjustable lumbar support.",
+        "The Arbor Task has manual tilt tension adjustment.",
+        "The Arbor Task is assembled in Oranview."
+      ]
+    },
+    {
+      "doc_id": "DOC-039",
+      "title": "Kinetiq Seat spec sheet (fictional)",
+      "product": "Kinetiq Seat",
+      "category": "chair",
+      "sentences": [
+        "The Kinetiq Seat is a office chair made by Ferrovane Works.",
+        "The Kinetiq Seat supports a maximum load of 136 kg.",
+        "The Kinetiq Seat weighs 21 kg fully assembled.",
+        "The Kinetiq Seat carries a 10-year warranty.",
+        "The Kinetiq Seat seat height adjusts up to 540 mm.",
+        "The Kinetiq Seat supports a tilt lock.",
+        "The Kinetiq Seat also includes a headrest.",
+        "The Kinetiq Seat does not support a seat depth slider.",
+        "The Kinetiq Seat has automatic tilt tension adjustment.",
+        "The Kinetiq Seat is assembled in Nordhaven Flats."
+      ]
+    },
+    {
+      "doc_id": "DOC-040",
+      "title": "Lumbo Flex spec sheet (fictional)",
+      "product": "Lumbo Flex",
+      "category": "chair",
+      "sentences": [
+        "The Lumbo Flex is a office chair made by Sablewind Tech.",
+        "The Lumbo Flex supports a maximum load of 120 kg.",
+        "The Lumbo Flex weighs 16 kg fully assembled.",
+        "The Lumbo Flex carries a 7-year warranty.",
+        "The Lumbo Flex seat height adjusts up to 520 mm.",
+        "The Lumbo Flex supports adjustable lumbar support.",
+        "The Lumbo Flex also includes a tilt lock.",
+        "The Lumbo Flex does not support a headrest.",
+        "The Lumbo Flex has automatic tilt tension adjustment.",
+        "The Lumbo Flex is assembled in Nordhaven Flats."
+      ]
+    },
+    {
+      "doc_id": "DOC-041",
+      "title": "Crema Forge spec sheet (fictional)",
+      "product": "Crema Forge",
+      "category": "espresso",
+      "sentences": [
+        "The Crema Forge is a espresso machine made by Sablewind Tech.",
+        "The Crema Forge pump produces 19 bar of pressure.",
+        "The Crema Forge water tank holds 1.2 liters.",
+        "The Crema Forge heats up in 30 seconds.",
+        "The Crema Forge is rated at 1200 W.",
+        "The Crema Forge supports a built-in grinder.",
+        "The Crema Forge also includes a hot water spout.",
+        "The Crema Forge does not support a PID temperature controller.",
+        "The Crema Forge uses a single boiler.",
+        "The Crema Forge is assembled in Oranview."
+      ]
+    },
+    {
+      "doc_id": "DOC-042",
+      "title": "Barista Lune spec sheet (fictional)",
+      "product": "Barista Lune",
+      "category": "espresso",
+      "sentences": [
+        "The Barista Lune is a espresso machine made by Hexaline Gear.",
+        "The Barista Lune pump produces 20 bar of pressure.",
+        "The Barista Lune water tank holds 1.2 liters.",
+        "The Barista Lune heats up in 45 seconds.",
+        "The Barista Lune is rated at 1700 W.",
+        "The Barista Lune supports a steam wand.",
+        "The Barista Lune also includes a built-in grinder.",
+        "The Barista Lune does not support a PID temperature controller.",
+        "The Barista Lune uses a dual boiler.",
+        "The Barista Lune is assembled in Quillbridge."
+      ]
+    },
+    {
+      "doc_id": "DOC-043",
+      "title": "Ristra 9 spec sheet (fictional)",
+      "product": "Ristra 9",
+      "category": "espresso",
+      "sentences": [
+        "The Ristra 9 is a espresso machine made by Brenwick Instruments.",
+        "The Ristra 9 pump produces 15 bar of pressure.",
+        "The Ristra 9 water tank holds 1.5 liters.",
+        "The Ristra 9 heats up in 45 seconds.",
+        "The Ristra 9 is rated at 1500 W.",
+        "The Ristra 9 supports a hot water spout.",
+        "The Ristra 9 also includes a PID temperature controller.",
+        "The Ristra 9 does not support auto shut-off.",
+        "The Ristra 9 uses a single boiler.",
+        "The Ristra 9 is assembled in Kestrel Point."
+      ]
+    },
+    {
+      "doc_id": "DOC-044",
+      "title": "Doppio Arc spec sheet (fictional)",
+      "product": "Doppio Arc",
+      "category": "espresso",
+      "sentences": [
+        "The Doppio Arc is a espresso machine made by Quillmark Labs.",
+        "The Doppio Arc pump produces 9 bar of pressure.",
+        "The Doppio Arc water tank holds 1.2 liters.",
+        "The Doppio Arc heats up in 45 seconds.",
+        "The Doppio Arc is rated at 1500 W.",
+        "The Doppio Arc supports a steam wand.",
+        "The Doppio Arc also includes a hot water spout.",
+        "The Doppio Arc does not support a PID temperature controller.",
+        "The Doppio Arc uses a single boiler.",
+        "The Doppio Arc is assembled in Oranview."
+      ]
+    },
+    {
+      "doc_id": "DOC-045",
+      "title": "Moka Prime spec sheet (fictional)",
+      "product": "Moka Prime",
+      "category": "espresso",
+      "sentences": [
+        "The Moka Prime is a espresso machine made by Hexaline Gear.",
+        "The Moka Prime pump produces 15 bar of pressure.",
+        "The Moka Prime water tank holds 1.8 liters.",
+        "The Moka Prime heats up in 45 seconds.",
+        "The Moka Prime is rated at 1200 W.",
+        "The Moka Prime supports a steam wand.",
+        "The Moka Prime also includes a hot water spout.",
+        "The Moka Prime does not support a built-in grinder.",
+        "The Moka Prime uses a dual boiler.",
+        "The Moka Prime is assembled in Port Calder."
+      ]
+    },
+    {
+      "doc_id": "DOC-046",
+      "title": "Ridgecamp 2 spec sheet (fictional)",
+      "product": "Ridgecamp 2",
+      "category": "tent",
+      "sentences": [
+        "The Ridgecamp 2 is a camping tent made by Brenwick Instruments.",
+        "The Ridgecamp 2 has a packed weight of 2.1 kg.",
+        "The Ridgecamp 2 flysheet has a waterproof rating of 3000 mm.",
+        "The Ridgecamp 2 can be pitched in 8 minutes.",
+        "The Ridgecamp 2 offers a peak height of 100 cm.",
+        "The Ridgecamp 2 supports storm guy lines.",
+        "The Ridgecamp 2 also includes color-coded poles.",
+        "The Ridgecamp 2 does not support a vestibule.",
+        "The Ridgecamp 2 has a single wall design.",
+        "The Ridgecamp 2 is assembled in Quillbridge."
+      ]
+    },
+    {
+      "doc_id": "DOC-047",
+      "title": "Pinehollow 4 spec sheet (fictional)",
+      "product": "Pinehollow 4",
+      "category": "tent",
+      "sentences": [
+        "The Pinehollow 4 is a camping tent made by Teslow Appliances.",
+        "The Pinehollow 4 has a packed weight of 1.4 kg.",
+        "The Pinehollow 4 flysheet has a waterproof rating of 1500 mm.",
+        "The Pinehollow 4 can be pitched in 10 minutes.",
+        "The Pinehollow 4 offers a peak height of 100 cm.",
+        "The Pinehollow 4 supports storm guy lines.",
+        "The Pinehollow 4 also includes a vestibule.",
+        "The Pinehollow 4 does not support mesh ventilation panels.",
+        "The Pinehollow 4 has a dual wall design.",
+        "The Pinehollow 4 is assembled in Port Calder."
+      ]
+    },
+    {
+      "doc_id": "DOC-048",
+      "title": "Summit Nest spec sheet (fictional)",
+      "product": "Summit Nest",
+      "category": "tent",
+      "sentences": [
+        "The Summit Nest is a camping tent made by Lumora Devices.",
+        "The Summit Nest has a packed weight of 2.8 kg.",
+        "The Summit Nest flysheet has a waterproof rating of 2000 mm.",
+        "The Summit Nest can be pitched in 5 minutes.",
+        "The Summit Nest offers a peak height of 120 cm.",
+        "The Summit Nest supports a vestibule.",
+        "The Summit Nest also includes mesh ventilation panels.",
+        "The Summit Nest does not support color-coded poles.",
+        "The Summit Nest has a single wall design.",
+        "The Summit Nest is assembled in Tarrow Bay."
+      ]
+    },
+    {
+      "doc_id": "DOC-049",
+      "title": "Driftwood Dome spec sheet (fictional)",
+      "product": "Driftwood Dome",
+      "category": "tent",
+      "sentences": [
+        "The Driftwood Dome is a camping tent made by Quillmark Labs.",
+        "The Driftwood Dome has a packed weight of 1.4 kg.",
+        "The Driftwood Dome flysheet has a waterproof rating of 4000 mm.",
+        "The Driftwood Dome can be pitched in 8 minutes.",
+        "The Driftwood Dome offers a peak height of 100 cm.",
+        "The Driftwood Dome supports a footprint groundsheet.",
+        "The Driftwood Dome also includes mesh ventilation panels.",
+        "The Driftwood Dome does not support a vestibule.",
+        "The Driftwood Dome has a dual wall design.",
+        "The Driftwood Dome is assembled in Nordhaven Flats."
+      ]
+    },
+    {
+      "doc_id": "DOC-050",
+      "title": "Alpen Cove spec sheet (fictional)",
+      "product": "Alpen Cove",
+      "category": "tent",
+      "sentences": [
+        "The Alpen Cove is a camping tent made by Quillmark Labs.",
+        "The Alpen Cove has a packed weight of 1.4 kg.",
+        "The Alpen Cove flysheet has a waterproof rating of 4000 mm.",
+        "The Alpen Cove can be pitched in 15 minutes.",
+        "The Alpen Cove offers a peak height of 100 cm.",
+        "The Alpen Cove supports storm guy lines.",
+        "The Alpen Cove also includes mesh ventilation panels.",
+        "The Alpen Cove does not support a footprint groundsheet.",
+        "The Alpen Cove has a single wall design.",
+        "The Alpen Cove is assembled in Oranview."
+      ]
+    }
+  ]
+}

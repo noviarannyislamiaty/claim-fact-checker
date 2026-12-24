@@ -1,0 +1,362 @@
+{
+  "text": "Meet the Veltrix Aero. The Veltrix Aero lasts 6 hours on one charge. A full charge of the Veltrix Aero takes 60 minutes. The Veltrix Aero supports wireless charging. Each Veltrix Aero earbud weighs 7 grams. Is this the comfiest pair you will ever own? The Zentor Q9 lasts 12 hours on one charge.\n",
+  "sentences": [
+    {
+      "sentence": "Meet the Veltrix Aero.",
+      "start": 0,
+      "end": 22,
+      "check_worthy": false,
+      "reason": "call to action"
+    },
+    {
+      "sentence": "The Veltrix Aero lasts 6 hours on one charge.",
+      "start": 23,
+      "end": 68,
+      "check_worthy": true,
+      "reason": "names a product and states a quantity",
+      "verdict": {
+        "claim": "The Veltrix Aero lasts 6 hours on one charge.",
+        "label": "REFUTED",
+        "confidence": 0.9257,
+        "probabilities": {
+          "NOT ENOUGH INFO": 0.0338,
+          "REFUTED": 0.9257,
+          "SUPPORTED": 0.0405
+        },
+        "entity": "Veltrix Aero",
+        "evidence": [
+          {
+            "doc_id": "DOC-001",
+            "sentence_index": 1,
+            "product": "Veltrix Aero",
+            "text": "The Veltrix Aero delivers up to 8 hours of battery life on a single charge.",
+            "score": 1.861,
+            "bm25_norm": 1.0,
+            "tfidf_cos": 0.722
+          },
+          {
+            "doc_id": "DOC-001",
+            "sentence_index": 2,
+            "product": "Veltrix Aero",
+            "text": "A full charge of the Veltrix Aero takes 60 minutes.",
+            "score": 1.706,
+            "bm25_norm": 0.8149,
+            "tfidf_cos": 0.5971
+          },
+          {
+            "doc_id": "DOC-001",
+            "sentence_index": 3,
+            "product": "Veltrix Aero",
+            "text": "Each Veltrix Aero earbud weighs 7 grams.",
+            "score": 1.5726,
+            "bm25_norm": 0.6411,
+            "tfidf_cos": 0.504
+          }
+        ],
+        "signals": {
+          "entity_known": 1.0,
+          "entity_unknown_only": 0.0,
+          "top_score": 1.861,
+          "top_tfidf": 0.722,
+          "coverage": 0.6667,
+          "max_coverage_top3": 0.6667,
+          "has_number": 1.0,
+          "number_match": 0.0,
+          "number_mismatch": 1.0,
+          "negation_mismatch": 0.0,
+          "negation_x_coverage": 0.0,
+          "antonym_conflict": 0.0,
+          "antonym_x_coverage": 0.0,
+          "proper_noun_swap": 0.0
+        },
+        "correction": {
+          "type": "numeric",
+          "suggested_text": "The Veltrix Aero lasts 8 hours on one charge.",
+          "changes": [
+            {
+              "from": "6 hours",
+              "to": "8 hours"
+            }
+          ],
+          "source": "DOC-001"
+        }
+      }
+    },
+    {
+      "sentence": "A full charge of the Veltrix Aero takes 60 minutes.",
+      "start": 69,
+      "end": 120,
+      "check_worthy": true,
+      "reason": "names a product and states a quantity",
+      "verdict": {
+        "claim": "A full charge of the Veltrix Aero takes 60 minutes.",
+        "label": "SUPPORTED",
+        "confidence": 0.9998,
+        "probabilities": {
+          "NOT ENOUGH INFO": 0.0001,
+          "REFUTED": 0.0001,
+          "SUPPORTED": 0.9998
+        },
+        "entity": "Veltrix Aero",
+        "evidence": [
+          {
+            "doc_id": "DOC-001",
+            "sentence_index": 2,
+            "product": "Veltrix Aero",
+            "text": "A full charge of the Veltrix Aero takes 60 minutes.",
+            "score": 2.0,
+            "bm25_norm": 1.0,
+            "tfidf_cos": 1.0
+          },
+          {
+            "doc_id": "DOC-001",
+            "sentence_index": 1,
+            "product": "Veltrix Aero",
+            "text": "The Veltrix Aero delivers up to 8 hours of battery life on a single charge.",
+            "score": 1.4379,
+            "bm25_norm": 0.4447,
+            "tfidf_cos": 0.4311
+          },
+          {
+            "doc_id": "DOC-001",
+            "sentence_index": 3,
+            "product": "Veltrix Aero",
+            "text": "Each Veltrix Aero earbud weighs 7 grams.",
+            "score": 1.3871,
+            "bm25_norm": 0.3776,
+            "tfidf_cos": 0.3967
+          }
+        ],
+        "signals": {
+          "entity_known": 1.0,
+          "entity_unknown_only": 0.0,
+          "top_score": 2.0,
+          "top_tfidf": 1.0,
+          "coverage": 1.0,
+          "max_coverage_top3": 1.0,
+          "has_number": 1.0,
+          "number_match": 1.0,
+          "number_mismatch": 0.0,
+          "negation_mismatch": 0.0,
+          "negation_x_coverage": 0.0,
+          "antonym_conflict": 0.0,
+          "antonym_x_coverage": 0.0,
+          "proper_noun_swap": 0.0
+        },
+        "correction": null
+      }
+    },
+    {
+      "sentence": "The Veltrix Aero supports wireless charging.",
+      "start": 121,
+      "end": 165,
+      "check_worthy": true,
+      "reason": "names a product",
+      "verdict": {
+        "claim": "The Veltrix Aero supports wireless charging.",
+        "label": "REFUTED",
+        "confidence": 0.9719,
+        "probabilities": {
+          "NOT ENOUGH INFO": 0.0033,
+          "REFUTED": 0.9719,
+          "SUPPORTED": 0.0248
+        },
+        "entity": "Veltrix Aero",
+        "evidence": [
+          {
+            "doc_id": "DOC-001",
+            "sentence_index": 7,
+            "product": "Veltrix Aero",
+            "text": "The Veltrix Aero does not support wireless charging.",
+            "score": 1.9529,
+            "bm25_norm": 1.0,
+            "tfidf_cos": 0.9058
+          },
+          {
+            "doc_id": "DOC-001",
+            "sentence_index": 8,
+            "product": "Veltrix Aero",
+            "text": "The Veltrix Aero charging case has a matte finish.",
+            "score": 1.6251,
+            "bm25_norm": 0.7207,
+            "tfidf_cos": 0.5296
+          },
+          {
+            "doc_id": "DOC-001",
+            "sentence_index": 5,
+            "product": "Veltrix Aero",
+            "text": "The Veltrix Aero supports multipoint pairing.",
+            "score": 1.5545,
+            "bm25_norm": 0.6372,
+            "tfidf_cos": 0.4718
+          }
+        ],
+        "signals": {
+          "entity_known": 1.0,
+          "entity_unknown_only": 0.0,
+          "top_score": 1.9529,
+          "top_tfidf": 0.9058,
+          "coverage": 1.0,
+          "max_coverage_top3": 1.0,
+          "has_number": 0.0,
+          "number_match": 0.0,
+          "number_mismatch": 0.0,
+          "negation_mismatch": 1.0,
+          "negation_x_coverage": 1.0,
+          "antonym_conflict": 0.0,
+          "antonym_x_coverage": 0.0,
+          "proper_noun_swap": 0.0
+        },
+        "correction": {
+          "type": "rewrite_from_evidence",
+          "suggested_text": "The Veltrix Aero does not support wireless charging.",
+          "changes": [],
+          "source": "DOC-001"
+        }
+      }
+    },
+    {
+      "sentence": "Each Veltrix Aero earbud weighs 7 grams.",
+      "start": 166,
+      "end": 206,
+      "check_worthy": true,
+      "reason": "names a product and states a quantity",
+      "verdict": {
+        "claim": "Each Veltrix Aero earbud weighs 7 grams.",
+        "label": "SUPPORTED",
+        "confidence": 0.9998,
+        "probabilities": {
+          "NOT ENOUGH INFO": 0.0001,
+          "REFUTED": 0.0001,
+          "SUPPORTED": 0.9998
+        },
+        "entity": "Veltrix Aero",
+        "evidence": [
+          {
+            "doc_id": "DOC-001",
+            "sentence_index": 3,
+            "product": "Veltrix Aero",
+            "text": "Each Veltrix Aero earbud weighs 7 grams.",
+            "score": 2.0,
+            "bm25_norm": 1.0,
+            "tfidf_cos": 1.0
+          },
+          {
+            "doc_id": "DOC-001",
+            "sentence_index": 0,
+            "product": "Veltrix Aero",
+            "text": "The Veltrix Aero is a earbuds made by Oakshade Outfitters.",
+            "score": 1.5854,
+            "bm25_norm": 0.5994,
+            "tfidf_cos": 0.5713
+          },
+          {
+            "doc_id": "DOC-001",
+            "sentence_index": 6,
+            "product": "Veltrix Aero",
+            "text": "The Veltrix Aero also includes spatial audio.",
+            "score": 1.4256,
+            "bm25_norm": 0.434,
+            "tfidf_cos": 0.4171
+          }
+        ],
+        "signals": {
+          "entity_known": 1.0,
+          "entity_unknown_only": 0.0,
+          "top_score": 2.0,
+          "top_tfidf": 1.0,
+          "coverage": 1.0,
+          "max_coverage_top3": 1.0,
+          "has_number": 1.0,
+          "number_match": 1.0,
+          "number_mismatch": 0.0,
+          "negation_mismatch": 0.0,
+          "negation_x_coverage": 0.0,
+          "antonym_conflict": 0.0,
+          "antonym_x_coverage": 0.0,
+          "proper_noun_swap": 0.0
+        },
+        "correction": null
+      }
+    },
+    {
+      "sentence": "Is this the comfiest pair you will ever own?",
+      "start": 207,
+      "end": 251,
+      "check_worthy": false,
+      "reason": "question"
+    },
+    {
+      "sentence": "The Zentor Q9 lasts 12 hours on one charge.",
+      "start": 252,
+      "end": 295,
+      "check_worthy": true,
+      "reason": "names a product and states a quantity",
+      "verdict": {
+        "claim": "The Zentor Q9 lasts 12 hours on one charge.",
+        "label": "NOT ENOUGH INFO",
+        "confidence": 0.9987,
+        "probabilities": {
+          "NOT ENOUGH INFO": 0.9987,
+          "REFUTED": 0.0001,
+          "SUPPORTED": 0.0012
+        },
+        "entity": null,
+        "evidence": [
+          {
+            "doc_id": "DOC-003",
+            "sentence_index": 1,
+            "product": "Pulsewave Mini",
+            "text": "The Pulsewave Mini delivers up to 12 hours of battery life on a single charge.",
+            "score": 0.742,
+            "bm25_norm": 1.0,
+            "tfidf_cos": 0.484
+          },
+          {
+            "doc_id": "DOC-001",
+            "sentence_index": 1,
+            "product": "Veltrix Aero",
+            "text": "The Veltrix Aero delivers up to 8 hours of battery life on a single charge.",
+            "score": 0.7375,
+            "bm25_norm": 1.0,
+            "tfidf_cos": 0.4749
+          },
+          {
+            "doc_id": "DOC-002",
+            "sentence_index": 1,
+            "product": "Sonnet Drift",
+            "text": "The Sonnet Drift delivers up to 6 hours of battery life on a single charge.",
+            "score": 0.7375,
+            "bm25_norm": 1.0,
+            "tfidf_cos": 0.4749
+          }
+        ],
+        "signals": {
+          "entity_known": 0.0,
+          "entity_unknown_only": 1.0,
+          "top_score": 0.742,
+          "top_tfidf": 0.484,
+          "coverage": 0.4,
+          "max_coverage_top3": 0.4,
+          "has_number": 1.0,
+          "number_match": 1.0,
+          "number_mismatch": 0.0,
+          "negation_mismatch": 0.0,
+          "negation_x_coverage": 0.0,
+          "antonym_conflict": 0.0,
+          "antonym_x_coverage": 0.0,
+          "proper_noun_swap": 1.0
+        },
+        "correction": null
+      }
+    }
+  ],
+  "summary": {
+    "sentences": 7,
+    "checked_claims": 5,
+    "SUPPORTED": 2,
+    "REFUTED": 2,
+    "NOT ENOUGH INFO": 1,
+    "publish_ready": false
+  }
+}

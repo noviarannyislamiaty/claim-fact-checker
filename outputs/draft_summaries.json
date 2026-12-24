@@ -1,0 +1,18 @@
+{
+  "blog_ebike_roundup.txt": {
+    "sentences": 8,
+    "checked_claims": 5,
+    "SUPPORTED": 2,
+    "REFUTED": 2,
+    "NOT ENOUGH INFO": 1,
+    "publish_ready": false
+  },
+  "product_copy_earbuds.txt": {
+    "sentences": 7,
+    "checked_claims": 5,
+    "SUPPORTED": 2,
+    "REFUTED": 2,
+    "NOT ENOUGH INFO": 1,
+    "publish_ready": false
+  }
+}
